@@ -79,7 +79,12 @@ test('finalization workflow has no npm write/OIDC authority and preserves exact-
  assert.match(write,/contents: write/);assert.doesNotMatch(write,/id-token: write|npm publish|npm install|node scripts\//);
  assert.match(write,/release_fingerprint/);assert.match(write,/draft=false/);assert.match(write,/make_latest=false/);
  const old=source.slice(0,source.indexOf('  finalize_verify:'));
- assert.equal((old.match(/REMOTE_MAIN.*!=.*EXPECTED_SHA/g)||[]).length,4);
+ // Preserve all four existing fences and the additional immediate npm-publication fence.
+ assert.equal((old.match(/REMOTE_MAIN.*!=.*EXPECTED_SHA/g)||[]).length,5);
+ const finalNpmFence=old.indexOf('- name: Revalidate exact main immediately before npm publication');
+ const npmPublish=old.indexOf('- name: Publish package through npm OIDC');
+ assert.ok(finalNpmFence>=0 && npmPublish>finalNpmFence);
+ assert.equal((old.slice(finalNpmFence,npmPublish).match(/- name:/g)||[]).length,1);
 });
 
 test('privileged finalizer only clears the verified draft and refuses stale release, tag or main',()=>{
