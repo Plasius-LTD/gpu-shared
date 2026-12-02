@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Strengthen tokenless publication with a pinned npm client, an immediate current-main check and isolated OIDC publishing configuration.
+- Resolve the existing development process launcher to compatible patched versions and verify batch-argument boundaries.
+
 - Refresh supported security dependencies and published package baselines; preserve bounded-pattern validation and runtime contracts (weekly maintenance, 2026-11-22).
 
 - **Added**

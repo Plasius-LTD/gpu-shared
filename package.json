@@ -74,7 +74,10 @@
     "test:coverage": "c8 --reporter=lcov --reporter=text node --test",
     "pack:check": "npm run privacy:check && node scripts/verify-public-package.cjs",
     "privacy:check": "node scripts/verify-public-artifacts.cjs --source-only",
-    "prepublishOnly": "npm run build && npm run pack:check && npm run zero-three"
+    "prepublishOnly": "npm run build && npm run pack:check && npm run zero-three",
+    "test:release-policy": "node --test tests/tokenless-release-guards.tests.cjs tests/process-launcher.tests.cjs",
+    "posttest": "npm run test:release-policy",
+    "posttest:coverage": "npm run test:release-policy"
   },
   "keywords": [
     "webgpu",

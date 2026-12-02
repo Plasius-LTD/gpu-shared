@@ -388,3 +388,7 @@ consumer's workloads. Larger tiles allocate larger queues; the existing device
 limits and `memoryBudgetBytes` admission still apply.
 
 Motion progress notifications coalesce unchanged pointer bursts before taking GPU allocation snapshots. The moving phase remains distinct from stationary refinement; completed preview quality changes remain observable. This bounds host UI work without delaying camera submission.
+
+## Tokenless publication
+
+Releases use this repository’s main `cd.yml` workflow and protected production environment with npm Trusted Publishing. The publishing job pins the reviewed npm client, rechecks current main immediately before publication, and isolates empty npm configuration. See the [release guard design](docs/design/tokenless-release-guards.md).
