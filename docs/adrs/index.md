@@ -47,3 +47,5 @@
 
 - [ADR 0032: Conservative inspection motion startup](adr-0032-conservative-inspection-motion-start.md)
 - [ADR 0033: Inspection motion session boundaries](adr-0033-inspection-motion-session-boundaries.md)
+
+- [ADR 0034: Optional renderer peer families](adr-0034-optional-renderer-peer-families.md)

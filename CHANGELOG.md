@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Preserve the optional renderer 0.2 peer and admit the qualified renderer 0.3 API family without changing the existing development pin (#227).
+
 - Strengthen tokenless publication with a pinned npm client, an immediate current-main check and isolated OIDC publishing configuration.
 - Resolve the existing development process launcher to compatible patched versions and verify batch-argument boundaries.
 
