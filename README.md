@@ -32,7 +32,7 @@ npm install @plasius/gpu-shared @plasius/gpu-renderer
 
 Use a browser bundler, such as the one in your existing application, and serve it
 over HTTPS or localhost in a WebGPU-capable browser. The renderer is an optional
-peer of `gpu-shared` (compatible range `^0.2.66`) and is needed for this example.
+peer of `gpu-shared` (compatible range `^0.2.69 || ^0.3.0`) and is needed for this example. The optional peer permits independent hosts to retain the existing 0.2 renderer or adopt the qualified 0.3 renderer without mixing renderer versions.
 Installing the packages in Node does not provide a browser GPU.
 
 ## Create a scene: a material gallery
