@@ -4,6 +4,20 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [1.11.3] - 2026-12-30
+
 - Preserve the optional renderer 0.2 peer and admit the qualified renderer 0.3 API family without changing the existing development pin (#227).
 
 - Strengthen tokenless publication with a pinned npm client, an immediate current-main check and isolated OIDC publishing configuration.
@@ -1169,3 +1183,4 @@ All notable changes to this project will be documented in this file.
 [1.11.0]: https://github.com/Plasius-LTD/gpu-shared/releases/tag/v1.11.0
 [1.11.1]: https://github.com/Plasius-LTD/gpu-shared/releases/tag/v1.11.1
 [1.11.2]: https://github.com/Plasius-LTD/gpu-shared/releases/tag/v1.11.2
+[1.11.3]: https://github.com/Plasius-LTD/gpu-shared/releases/tag/v1.11.3
